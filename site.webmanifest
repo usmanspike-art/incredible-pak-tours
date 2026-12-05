@@ -1,0 +1,21 @@
+{
+  "name": "Incredible Pak Travel & Tours",
+  "short_name": "Incredible Pak",
+  "description": "Family and group tours to Skardu, Hunza, Swat and Kashmir from Lahore, Gujranwala and Islamabad with Incredible Pak Travel & Tours.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F9FD",
+  "theme_color": "#2F4FA2",
+  "icons": [
+    {
+      "src": "images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

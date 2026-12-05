@@ -1,0 +1,19 @@
+{
+  "name": "incredible-pak-tours",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-page tour website for Incredible Pak Travel & Tours Pvt Ltd (SECP Licence No. 0260199).",
+  "scripts": {
+    "build": "node build.mjs",
+    "images": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
